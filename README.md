@@ -2,7 +2,7 @@
 
 Projeto final para o Future Tech Leaders Brasil 2026, Space Tech Bootcamp.
 
-🌎 **Veja o storytelling publicado:** https://luizhenrque.github.io/CAPSTONE-FTL-BRASIL/
+🌎 **Veja o storytelling publicado:** https://ramosrodrigo-r.github.io/FTLProjeto/
 
 O site é atualizado automaticamente (via GitHub Actions) toda vez que um Pull Request é aceito na branch `main`. Leva 1–2 minutos depois do merge.
 

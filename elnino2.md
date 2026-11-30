@@ -114,9 +114,10 @@ Através do Future Tech Leaders, esse projeto em grupo é constituído por:
 - Rodrigo Ramos Rebouças
 - Andreza de Souza Dias
 - Laíne Reis de Moura
-- Laissa
+- Laissa P.
 - Melissa Francesca de Souza Raymundo
 - Renato Ferraz de Mendonça Coelho
 - Samuel Castro de Castro
+- Sophia Beltrão
 
 ![logo](assets/logos/union_logo.png) <!--{ style="width: 100%; max-width: 720px; display: block; margin: 1rem auto;" }-->

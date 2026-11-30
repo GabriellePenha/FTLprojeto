@@ -2,7 +2,7 @@
 
 Projeto final para o Future Tech Leaders Brasil 2026, Space Tech Bootcamp.
 
-🌎 **Veja o storytelling publicado:** https://ramosrodrigo-r.github.io/FTLProjeto/
+🌎 **Veja o storytelling publicado:** https://ramosrodrigo-r.github.io/FTLprojeto/
 
 O site é atualizado automaticamente (via GitHub Actions) toda vez que um Pull Request é aceito na branch `main`. Leva 1–2 minutos depois do merge.
 
@@ -15,6 +15,7 @@ O site é atualizado automaticamente (via GitHub Actions) toda vez que um Pull R
 - Melissa Francesca de Souza Raymundo
 - Renato Ferraz de Mendonça Coelho
 - Samuel Castro de Castro
+- Sophia Beltrão
 
 
 ## Até agora mapeamos os seguintes impactos:

@@ -24,6 +24,71 @@ Nas próximas sessões, vamos ver como esses impactos podem estar relacionados.
 
 ## Impactos de Eventos Extremos
 
+## Ceará: calor observado e riscos para 2027 <!--{ as="img" mode="tour" style="object-fit: contain; background: #f4e7d2;" }-->
+
+### <!--{ src="assets/ceara/funceme-el-nino-ceara.png" }-->
+#### 01 · O alerta da Funceme
+O El Niño pode favorecer mais calor e menos chuva no Ceará. Para avaliar a quadra chuvosa de 2027, a Funceme destaca a atuação da Zona de Convergência Intertropical (ZCIT) e também as condições do Atlântico tropical: o Pacífico, sozinho, não determina o resultado. A previsão é um alerta de risco, não a confirmação de seca. ([Funceme: possíveis impactos do El Niño no Ceará](https://www.funceme.br/?p=15023))
+
+Há um exemplo recente dessa variabilidade: mesmo durante o El Niño de 2023/2024, a quadra chuvosa do Ceará terminou acima da média, com influência importante das condições do Atlântico. ([Funceme: balanço da quadra chuvosa de 2024](https://www.funceme.br/?p=13039); [INMET: análise do El Niño em 2023–2024](https://portal.inmet.gov.br/noticias/el-ni%C3%B1o-saiba-como-foi-a-atua%C3%A7%C3%A3o-do-fen%C3%B4meno-no-brasil))
+
+*Imagem: captura da página da Funceme enviada para esta apresentação; o mapa nela exibido é do NOAA Coral Reef Watch, de 20 de maio de 2026.*
+
+### <!--{ src="assets/ceara/criacao-galinhas-calor.webp" }-->
+#### 02 · Calor e criação de animais
+Em Jaguaribara, no Vale do Jaguaribe, um criador relatou ao *Diário do Nordeste* a perda de 23 galinhas e a queda na produção de ovos. Veterinários ouvidos pela reportagem também mencionaram relatos de menor produção de leite e problemas reprodutivos em rebanhos. A causa oficial das mortes das aves não estava confirmada; o caso mostra a vulnerabilidade da produção ao calor, sem provar uma causa climática específica. ([Diário do Nordeste: reportagem sobre calor e produção agropecuária](https://diariodonordeste.verdesmares.com.br/negocios/agro/caso-de-criador-que-perdeu-23-galinhas-no-calor-acende-alerta-para-producao-de-leite-e-ovos-no-ceara-1.3807996))
+
+*Foto: Fabiane de Paula / Diário do Nordeste.*
+
+### <!--{ src="assets/ceara/fortaleza-calor.svg" }-->
+#### 03 · Uma semana de calor recorde em Fortaleza
+Em novembro, *O Estado* chamou atenção para o calor em Fortaleza e para seus efeitos na vida urbana. Outra reportagem do veículo descreveu a semana com a maior temperatura média dos últimos 77 anos. O registro ajuda a mostrar o calor vivido na capital, mas não deve ser atribuído apenas ao El Niño: mudanças climáticas de longo prazo e características urbanas também influenciam a exposição ao calor. ([O Estado: novembro quente em Fortaleza](https://oestadoce.com.br/geral/novembro-quente-em-fortaleza-acende-alerta-sobre-mudancas-climaticas/); [O Estado TV: recorde de calor em novembro](https://oestadoce.com.br/o-estado-tv/cuida-fortaleza-por-que-a-cidade-esta-cada-vez-mais-quente/))
+
+*Ilustração: calor urbano na orla de Fortaleza; imagem criada para representar o tema, não é uma fotografia do evento.*
+
+
+## Base documental: focos de calor em outubro de 2026
+![Capa do relatório mensal de focos de calor da Funceme, outubro de 2026](assets/ceara/focos-outubro-2026/capa-relatorio-outubro.jpg) <!--{ style="width: 100%; max-width: 1100px; display: block; margin: 1rem auto;" }-->
+
+Esta leitura se baseia no relatório mensal de focos de calor da Funceme, elaborado com dados do INPE e referente a outubro de 2026. Como o relatório de novembro ainda não está disponível, o recorte termina em 31 de outubro. Nos próximos passos, vamos comparar a série histórica do satélite AQUA e observar como os registros se distribuem pelo território cearense.
+
+Os números representam detecções de calor por satélite. Eles não correspondem necessariamente a incêndios distintos nem medem diretamente a área queimada. [Portal de monitoramento de focos de calor da Funceme](https://focoscalor.funceme.br).
+
+## Focos de calor no Ceará: leitura técnica <!--{ as="img" mode="tour" style="object-fit: contain; background: #f7f3ea;" }-->
+
+### <!--{ src="assets/ceara/focos-outubro-2026/metodos-contagem.svg" }-->
+#### 01 · Como ler os números
+O relatório mensal da Funceme cobre outubro de 2026. Para o mapa espacial, soma detecções de 11 satélites: foram 14.001 focos no Ceará. O próprio relatório alerta que um mesmo episódio pode ser detectado por mais de um satélite, então esse total não equivale a 14.001 incêndios únicos nem à área queimada.
+
+O boletim disponível termina em outubro; novembro não está incluído nesta análise. ([Portal de monitoramento de focos de calor da Funceme](https://focoscalor.funceme.br))
+
+*Imagem de capa do relatório mensal de focos de calor da Funceme, outubro de 2026.*
+
+### <!--{ src="assets/ceara/focos-outubro-2026/serie-aqua-outubro.png" }-->
+#### 02 · Comparação histórica com o satélite AQUA
+Na série comparável do satélite de referência AQUA, o Ceará teve 1.042 detecções em outubro de 2026: cerca de 32% menos que em outubro de 2025 (1.532) e 5,7% abaixo da média histórica de outubro (1.105). A média histórica usa registros de junho de 1998 a dezembro de 2025.
+
+Esta é uma comparação do número de detecções do AQUA. Não se deve compará-la diretamente com os 14.001 focos do conjunto de 11 satélites, que usa outro critério de contagem.
+
+*Figura 01 do relatório: série mensal do satélite de referência AQUA. Fonte: Funceme, com dados do INPE.*
+
+### <!--{ src="assets/ceara/focos-outubro-2026/mapa-ais-outubro.jpeg" }-->
+#### 03 · Distribuição pelo território
+Usando todos os satélites, a Funceme mapeou 14.001 detecções nos 184 municípios. O relatório destaca maior concentração nas porções noroeste e sul do Ceará. Entre as Áreas Integradas de Segurança Pública (AIS), aparecem à frente a AIS 16 (2.406 focos), AIS 19 (2.209), AIS 21 (1.845), AIS 14 (1.743) e AIS 17 (1.273).
+
+*Figura 02 do relatório: focos detectados nas AIS em outubro de 2026. Fonte: Funceme, com dados do INPE.*
+
+### <!--{ src="assets/ceara/focos-outubro-2026/ranking-municipios-bacias.svg" }-->
+#### 04 · Municípios e bacias com mais detecções
+Farias Brito liderou o ranking municipal, com 462 detecções. Crateús e Sobral tiveram 450 cada; Ipueiras, 426; e Icó, 395. Por bacias hidrográficas, Alto Jaguaribe (17,80%), Acaraú (16,51%), Salgado (13,19%), Banabuiú (12,31%) e Metropolitana (10,63%) reuniram, juntas, cerca de 70,4% dos registros apresentados na tabela do relatório.
+
+*Gráfico elaborado a partir das tabelas 01 e 02 do relatório mensal da Funceme, com dados do INPE.*
+
+### <!--{ src="assets/ceara/focos-outubro-2026/conservacao.svg" }-->
+#### 05 · Unidades de conservação e Territórios Indígenas
+O relatório contabilizou 952 detecções em Unidades de Conservação (UCs) e Territórios Indígenas: 667 em UCs federais, 254 em estaduais e 31 em Territórios Indígenas. A APA da Chapada do Araripe registrou 528. Nas UCs estaduais, a APA do Boqueirão do Poti e o Corredor Ecológico do Rio Pacoti concentraram aproximadamente 44% dos focos.
+
+Esses números localizam detecções de calor; não demonstram, por si sós, a causa das ocorrências nem uma relação causal com o El Niño. O relatório também não estima a área queimada. *Fonte: Funceme, com dados do INPE, outubro de 2026.*
 
 ## Seca na Região Agreste de Pernambuco <!--{ as="eox-map" class="overlay-br" mode="tour" }-->
 
@@ -90,6 +155,7 @@ Através de dados do AIRS L3 conseguimos registrar as concentrações de monóxi
 25 de outubro de 2026, o sensor AIRS, a bordo do satélite Aqua, registrou concentrações de monóxido de carbono altas sobre grande parte da Amazônia, incluindo a região de Manaus.
 
 *Fonte: NASA GIBS.*
+
 
 ## Sul do Brasil: impactos
 ## Chubvas no Sul <!--{ as="img" mode="tour" style="object-fit: contain; background: #ffffff;" }-->

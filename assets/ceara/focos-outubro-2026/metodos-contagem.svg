@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+<title id="title">Duas formas de contar focos de calor</title>
+<desc id="desc">Comparação entre a série de referência AQUA, com 1.042 detecções, e o conjunto de 11 satélites, com 14.001 detecções em outubro de 2026.</desc>
+<rect width="1600" height="1000" fill="#f7f3ea"/>
+<text x="100" y="125" fill="#18333b" font-family="Arial,sans-serif" font-size="40" font-weight="700">Duas leituras, dois objetivos</text>
+<text x="100" y="175" fill="#53686c" font-family="Arial,sans-serif" font-size="22">Funceme · Ceará · outubro de 2026</text>
+<rect x="95" y="245" width="640" height="520" rx="22" fill="#fff" stroke="#d9d8ce" stroke-width="2"/>
+<rect x="865" y="245" width="640" height="520" rx="22" fill="#fff" stroke="#d9d8ce" stroke-width="2"/>
+<text x="145" y="325" fill="#a43b24" font-family="Arial,sans-serif" font-size="26" font-weight="700">SÉRIE DE REFERÊNCIA</text>
+<text x="145" y="380" fill="#18333b" font-family="Arial,sans-serif" font-size="35" font-weight="700">Satélite AQUA</text>
+<text x="145" y="525" fill="#18333b" font-family="Arial,sans-serif" font-size="104" font-weight="700">1.042</text>
+<text x="150" y="575" fill="#53686c" font-family="Arial,sans-serif" font-size="24">detecções no mês</text>
+<text x="145" y="675" fill="#53686c" font-family="Arial,sans-serif" font-size="22">Série usada para comparar tendências</text>
+<text x="145" y="710" fill="#53686c" font-family="Arial,sans-serif" font-size="22">com o histórico mensal.</text>
+<text x="915" y="325" fill="#a43b24" font-family="Arial,sans-serif" font-size="26" font-weight="700">CONJUNTO DE MONITORAMENTO</text>
+<text x="915" y="380" fill="#18333b" font-family="Arial,sans-serif" font-size="35" font-weight="700">11 satélites</text>
+<text x="915" y="525" fill="#18333b" font-family="Arial,sans-serif" font-size="104" font-weight="700">14.001</text>
+<text x="920" y="575" fill="#53686c" font-family="Arial,sans-serif" font-size="24">detecções no mês</text>
+<text x="915" y="675" fill="#53686c" font-family="Arial,sans-serif" font-size="22">Usado para observar a distribuição</text>
+<text x="915" y="710" fill="#53686c" font-family="Arial,sans-serif" font-size="22">espacial dos focos.</text>
+<path d="M760 465h80" stroke="#be4a2d" stroke-width="5" stroke-dasharray="9 12"/>
+<circle cx="800" cy="465" r="34" fill="#f7f3ea" stroke="#be4a2d" stroke-width="3"/>
+<text x="800" y="473" text-anchor="middle" fill="#a43b24" font-family="Arial,sans-serif" font-size="25" font-weight="700">≠</text>
+<text x="800" y="830" text-anchor="middle" fill="#a43b24" font-family="Arial,sans-serif" font-size="24" font-weight="700">Métodos diferentes: não compare os totais diretamente</text>
+<text x="800" y="885" text-anchor="middle" fill="#53686c" font-family="Arial,sans-serif" font-size="19">Um mesmo episódio pode ser detectado por mais de um satélite.</text>
+</svg>

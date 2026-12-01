@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+<title id="title">Maiores registros de focos de calor no Ceará em outubro de 2026</title>
+<desc id="desc">Gráficos dos cinco municípios e das cinco bacias hidrográficas com mais detecções de focos de calor, conforme o relatório mensal da Funceme.</desc>
+<rect width="1600" height="1000" fill="#f7f3ea"/>
+<text x="90" y="95" fill="#18333b" font-family="Arial,sans-serif" font-size="38" font-weight="700">Onde se concentram os registros?</text>
+<text x="90" y="140" fill="#53686c" font-family="Arial,sans-serif" font-size="22">Outubro de 2026 · dados de todos os satélites · totais reportados pela Funceme</text>
+<line x1="800" y1="195" x2="800" y2="900" stroke="#d4d7cf" stroke-width="2"/>
+<text x="100" y="225" fill="#a43b24" font-family="Arial,sans-serif" font-size="27" font-weight="700">MUNICÍPIOS</text>
+<text x="100" y="260" fill="#53686c" font-family="Arial,sans-serif" font-size="18">Número de detecções</text>
+<text x="850" y="225" fill="#a43b24" font-family="Arial,sans-serif" font-size="27" font-weight="700">BACIAS HIDROGRÁFICAS</text>
+<text x="850" y="260" fill="#53686c" font-family="Arial,sans-serif" font-size="18">Participação no total estadual</text>
+<g font-family="Arial,sans-serif" font-size="22" fill="#233c43">
+ <text x="100" y="335">Farias Brito</text><text x="100" y="445">Crateús</text><text x="100" y="555">Sobral</text><text x="100" y="665">Ipueiras</text><text x="100" y="775">Icó</text>
+ <text x="850" y="335">Alto Jaguaribe</text><text x="850" y="445">Acaraú</text><text x="850" y="555">Salgado</text><text x="850" y="665">Banabuiú</text><text x="850" y="775">Metropolitana</text>
+</g>
+<g fill="#eadfd0">
+ <rect x="100" y="355" width="570" height="28" rx="14"/><rect x="100" y="465" width="570" height="28" rx="14"/><rect x="100" y="575" width="570" height="28" rx="14"/><rect x="100" y="685" width="570" height="28" rx="14"/><rect x="100" y="795" width="570" height="28" rx="14"/>
+ <rect x="850" y="355" width="570" height="28" rx="14"/><rect x="850" y="465" width="570" height="28" rx="14"/><rect x="850" y="575" width="570" height="28" rx="14"/><rect x="850" y="685" width="570" height="28" rx="14"/><rect x="850" y="795" width="570" height="28" rx="14"/>
+</g>
+<g fill="#e47845">
+ <rect x="100" y="355" width="570" height="28" rx="14"/><rect x="100" y="465" width="555" height="28" rx="14"/><rect x="100" y="575" width="555" height="28" rx="14"/><rect x="100" y="685" width="525" height="28" rx="14"/><rect x="100" y="795" width="486" height="28" rx="14"/>
+</g>
+<g fill="#bf4c31">
+ <rect x="850" y="355" width="570" height="28" rx="14"/><rect x="850" y="465" width="529" height="28" rx="14"/><rect x="850" y="575" width="422" height="28" rx="14"/><rect x="850" y="685" width="394" height="28" rx="14"/><rect x="850" y="795" width="340" height="28" rx="14"/>
+</g>
+<g font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#233c43">
+ <text x="685" y="378">462</text><text x="670" y="488">450</text><text x="670" y="598">450</text><text x="640" y="708">426</text><text x="600" y="818">395</text>
+ <text x="1435" y="378">17,80% · 2.492</text><text x="1395" y="488">16,51% · 2.312</text><text x="1288" y="598">13,19% · 1.847</text><text x="1260" y="708">12,31% · 1.724</text><text x="1205" y="818">10,63% · 1.489</text>
+</g>
+<text x="100" y="890" fill="#53686c" font-family="Arial,sans-serif" font-size="18">Crateús e Sobral empatam na 2ª posição, atrás de Farias Brito.</text>
+<text x="850" y="890" fill="#53686c" font-family="Arial,sans-serif" font-size="18">As cinco bacias somam cerca de 70,4% dos registros nas bacias listadas.</text>
+</svg>

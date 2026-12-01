@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Calor urbano em Fortaleza</title>
+  <desc id="desc">Ilustração editorial do sol forte sobre a orla e os edifícios de Fortaleza, com ondas de calor sobre a cidade.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6b55f"/>
+      <stop offset=".62" stop-color="#f9d49a"/>
+      <stop offset="1" stop-color="#f5e9d0"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#77a9a8"/>
+      <stop offset="1" stop-color="#275e70"/>
+    </linearGradient>
+    <radialGradient id="sun">
+      <stop offset="0" stop-color="#fff2b7"/>
+      <stop offset="1" stop-color="#ef7b42"/>
+    </radialGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="24"/></filter>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+  <circle cx="1220" cy="235" r="150" fill="#f38c4c" opacity=".22" filter="url(#soft)"/>
+  <circle cx="1220" cy="235" r="95" fill="url(#sun)"/>
+  <path d="M0 525 C240 480 370 535 600 500 C850 460 1030 520 1250 475 C1400 445 1510 470 1600 450 L1600 1000 L0 1000Z" fill="#e9b779" opacity=".55"/>
+  <path d="M0 660 C230 620 420 690 650 645 C900 595 1140 665 1370 620 C1470 600 1540 606 1600 590 L1600 1000 L0 1000Z" fill="#c78356"/>
+  <g fill="#66534a">
+    <path d="M65 690V515h93v175zM180 690V462h72v228zM272 690V535h110v155zM405 690V420h105v270zM535 690V485h82v205zM645 690V380h135v310zM805 690V475h92v215zM920 690V435h118v255zM1060 690V500h72v190zM1155 690V400h130v290zM1310 690V470h90v220zM1420 690V515h110v175z"/>
+    <path d="M0 690h1600v45H0z" fill="#493f3b"/>
+  </g>
+  <g fill="#f5ddbb" opacity=".9">
+    <path d="M82 548h18v26H82zM119 548h18v26h-18zM200 497h14v24h-14zM228 497h14v24h-14zM297 562h19v24h-19zM338 562h19v24h-19zM430 450h18v25h-18zM466 450h18v25h-18zM566 516h17v24h-17zM688 417h20v28h-20zM725 417h20v28h-20zM834 502h17v24h-17zM953 470h18v25h-18zM990 470h18v25h-18zM1180 430h19v26h-19zM1220 430h19v26h-19zM1340 495h17v25h-17zM1460 540h17v25h-17z"/>
+  </g>
+  <path d="M0 735 C230 705 410 755 650 720 C900 685 1110 748 1370 710 C1470 696 1540 700 1600 690 V1000H0Z" fill="url(#sea)"/>
+  <path d="M0 790 C300 752 410 820 720 777 C1010 737 1250 809 1600 755" fill="none" stroke="#d8d2b7" stroke-width="8" opacity=".55"/>
+  <path d="M0 875 C270 830 490 905 760 855 C1050 800 1280 885 1600 825" fill="none" stroke="#d8d2b7" stroke-width="5" opacity=".34"/>
+  <g fill="none" stroke="#b95335" stroke-width="13" stroke-linecap="round" opacity=".45">
+    <path d="M240 425c-52-44 52-82 0-128s52-82 0-128"/>
+    <path d="M410 390c-52-44 52-82 0-128s52-82 0-128"/>
+    <path d="M580 420c-52-44 52-82 0-128s52-82 0-128"/>
+  </g>
+  <g fill="#243e42" opacity=".8">
+    <path d="M90 747h18v-62h-18zM75 702h48l-24-40z"/>
+    <path d="M1510 730h16v-58h-16zM1497 690h42l-21-35z"/>
+  </g>
+</svg>

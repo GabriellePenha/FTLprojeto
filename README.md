@@ -25,6 +25,8 @@ Escreva o impacto na sua região nesse lista!
 
 - Seca extensiva no agreste de Pernambuco. Local encontrado para retratar a seca foi Panelas-PE
 - El Niño na Paraíba em 2026: calor, irregularidade das chuvas e riscos para a água e a produção rural, distinguindo previsões de registros observados.
+- Ceará: relatos recentes de calor em Fortaleza e de perdas na criação de aves/produção agropecuária, além do risco de redução das chuvas na quadra chuvosa de 2027. Distinguir observações e relatos jornalísticos das projeções, sem atribuir episódios isolados exclusivamente ao El Niño; a influência do Atlântico também é decisiva.
+- Focos de calor no Ceará em outubro de 2026: diferenciar 1.042 detecções da série de referência AQUA das 14.001 detecções usando 11 satélites; considerar possível repetição de detecções e não atribuir os focos diretamente ao El Niño.
 - Queimadas na regiao amazonica e do Para
 - Microtornado no oeste do Rio Grande do Sul
 

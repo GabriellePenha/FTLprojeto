@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+<title id="title">Detecções de focos de calor em áreas de conservação no Ceará</title>
+<desc id="desc">Distribuição dos 952 focos de calor identificados em unidades de conservação e territórios indígenas em outubro de 2026.</desc>
+<rect width="1600" height="1000" fill="#f7f3ea"/>
+<text x="100" y="110" fill="#18333b" font-family="Arial,sans-serif" font-size="40" font-weight="700">Áreas protegidas também aparecem no monitoramento</text>
+<text x="100" y="160" fill="#53686c" font-family="Arial,sans-serif" font-size="22">952 detecções em UCs e Territórios Indígenas · outubro de 2026</text>
+<text x="100" y="265" fill="#233c43" font-family="Arial,sans-serif" font-size="25" font-weight="700">Distribuição dos registros</text>
+<g font-family="Arial,sans-serif" font-size="22" fill="#233c43">
+ <text x="100" y="350">Unidades federais</text><text x="100" y="480">Unidades estaduais</text><text x="100" y="610">Territórios indígenas</text>
+</g>
+<g fill="#e4d9c9">
+ <rect x="100" y="375" width="870" height="32" rx="16"/><rect x="100" y="505" width="870" height="32" rx="16"/><rect x="100" y="635" width="870" height="32" rx="16"/>
+</g>
+<g fill="#be4a2d">
+ <rect x="100" y="375" width="870" height="32" rx="16"/><rect x="100" y="505" width="331" height="32" rx="16"/><rect x="100" y="635" width="40" height="32" rx="16"/>
+</g>
+<g font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#233c43">
+ <text x="995" y="400">667 · 70,1%</text><text x="455" y="530">254 · 26,7%</text><text x="165" y="660">31 · 3,3%</text>
+</g>
+<line x1="1060" y1="260" x2="1060" y2="760" stroke="#d4d7cf" stroke-width="2"/>
+<text x="1120" y="300" fill="#a43b24" font-family="Arial,sans-serif" font-size="25" font-weight="700">Destaques do relatório</text>
+<circle cx="1140" cy="390" r="7" fill="#e47845"/><text x="1165" y="398" fill="#233c43" font-family="Arial,sans-serif" font-size="21">APA da Chapada do Araripe:</text><text x="1165" y="430" fill="#233c43" font-family="Arial,sans-serif" font-size="21" font-weight="700">528 detecções</text>
+<circle cx="1140" cy="505" r="7" fill="#e47845"/><text x="1165" y="513" fill="#233c43" font-family="Arial,sans-serif" font-size="21">APA do Boqueirão do Poti +</text><text x="1165" y="545" fill="#233c43" font-family="Arial,sans-serif" font-size="21">Corredor do Rio Pacoti:</text><text x="1165" y="577" fill="#233c43" font-family="Arial,sans-serif" font-size="21" font-weight="700">cerca de 44% das detecções</text><text x="1165" y="607" fill="#53686c" font-family="Arial,sans-serif" font-size="18">nas UCs estaduais</text>
+<circle cx="1140" cy="690" r="7" fill="#e47845"/><text x="1165" y="698" fill="#233c43" font-family="Arial,sans-serif" font-size="21">Territórios indígenas:</text><text x="1165" y="730" fill="#233c43" font-family="Arial,sans-serif" font-size="21" font-weight="700">31 detecções</text>
+<text x="100" y="805" fill="#53686c" font-family="Arial,sans-serif" font-size="20">Os focos são detecções por satélite: não equivalem diretamente a incêndios únicos nem à área queimada.</text>
+<text x="100" y="870" fill="#53686c" font-family="Arial,sans-serif" font-size="18">Fonte: relatório mensal da Funceme, com dados do INPE, outubro de 2026.</text>
+</svg>

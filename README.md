@@ -16,6 +16,7 @@ O site é atualizado automaticamente (via GitHub Actions) toda vez que um Pull R
 - Renato Ferraz de Mendonça Coelho
 - Samuel Castro de Castro
 - Sophia Beltrão
+- Gabrielle Vasconcelos de Mendonça Penha
 
 
 ## Até agora mapeamos os seguintes impactos:
@@ -29,6 +30,7 @@ Escreva o impacto na sua região nesse lista!
 - Focos de calor no Ceará em outubro de 2026: diferenciar 1.042 detecções da série de referência AQUA das 14.001 detecções usando 11 satélites; considerar possível repetição de detecções e não atribuir os focos diretamente ao El Niño.
 - Queimadas na regiao amazonica e do Para
 - Microtornado no oeste do Rio Grande do Sul
+- O Impacto do El Niño na Baixada Fluminense no RJ: episódios de chuvas intensas. Em municípios como Duque de Caxias, Nova Iguaçu e Belford Roxo, esses eventos podem agravar problemas recorrentes de enchentes, alagamentos e deslizamentos, especialmente em áreas de maior vulnerabilidade urbana.
 
 
 ## Coisas para fazer:
